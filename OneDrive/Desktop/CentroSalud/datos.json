@@ -1,0 +1,13 @@
+{
+  "pacientes": [
+    {
+      "dni": "77278327",
+      "nombres": "Kevin Rojas Amoretti",
+      "edad": 22,
+      "sexo": "M",
+      "comunidad": "urbana"
+    }
+  ],
+  "citas": [],
+  "atenciones": []
+}
