@@ -1,0 +1,12 @@
+# Datos del Centro de Salud Urbano
+# Un registro por línea, campos separados por |
+
+[PACIENTES]
+# dni|nombres|edad|sexo|comunidad
+77278327|Kevin Rojas Amoretti|22|M|urbana
+
+[CITAS]
+# id_cita|dni_paciente|fecha|hora|motivo|estado
+
+[ATENCIONES]
+# id_atencion|dni_paciente|fecha|sintomas|diagnostico|tratamiento
