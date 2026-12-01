@@ -511,11 +511,8 @@ class CentroSaludApp:
 def iniciar_aplicacion(ruta_datos="datos.json"):
     ventana = tk.Tk()
     try:
-<<<<<<< HEAD
+
         repositorio = RepositorioTxt(ruta_datos)
-=======
-        repositorio = RepositorioJson(ruta_datos)
->>>>>>> 7e52ec540151c1db2d26cd965b6c2fb20e44e5b8
         pacientes = ServicioPacientes(repositorio)
         citas = ServicioCitas(repositorio, pacientes)
         atenciones = ServicioAtenciones(repositorio, pacientes)
@@ -529,8 +526,5 @@ def iniciar_aplicacion(ruta_datos="datos.json"):
 
 
 if __name__ == "__main__":
-<<<<<<< HEAD
     iniciar_aplicacion()
-=======
-    iniciar_aplicacion()
->>>>>>> 7e52ec540151c1db2d26cd965b6c2fb20e44e5b8
+
