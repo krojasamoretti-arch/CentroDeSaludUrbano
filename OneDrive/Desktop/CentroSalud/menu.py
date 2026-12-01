@@ -6,8 +6,8 @@ from servicios import (
     ServicioCitas,
     ServicioAtenciones,
     GeneradorReporte,
-)
-from formateadores import texto_paciente, texto_cita, texto_atencion
+)   
+from privacidad import texto_paciente, texto_cita, texto_atencion
 
 MENU = """
 ===== SistemaRural-PE =====
