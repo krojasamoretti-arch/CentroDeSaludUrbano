@@ -508,7 +508,7 @@ class CentroSaludApp:
             self.ventana.destroy()
 
 
-def iniciar_aplicacion(ruta_datos="datos.json"):
+def iniciar_aplicacion(ruta_datos="datos.txt"):
     ventana = tk.Tk()
     try:
 
